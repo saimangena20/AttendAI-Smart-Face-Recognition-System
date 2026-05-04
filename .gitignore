@@ -1,0 +1,12 @@
+/.venv/
+/.venv-1/
+__pycache__/
+*.pyc
+attendance_record.csv
+*.log
+/.ipynb_checkpoints/
+Known_Faces/
+.DS_Store
+venv/
+env/
+*.egg-info/
